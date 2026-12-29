@@ -10,6 +10,12 @@
 
 - ⚡ Fun fact **I am funny**
 
+<h3 align="left">Recent Projects:</h3>
+
+- **[Smart Interview Management Application](https://github.com/Ayushsingh20045/Smart-Interview-Management-Application)** - A career-management platform for tracking applications and preparing for interviews with Gemini AI. [Live demo](https://smart-interview-management-applicat.vercel.app/)
+- **[Hookflow](https://github.com/Ayushsingh20045/Hookflow-Webhook-management-system)** - A webhook-management backend built with NestJS, TypeORM, MySQL, and BullMQ.
+- **[My Portfolio](https://github.com/Ayushsingh20045/My-Portfolio)** - A responsive portfolio showcasing my projects and development journey. [Visit the portfolio](https://my-portfolio-m698.vercel.app/)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/feed/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ayush singh" height="30" width="40" /></a>
